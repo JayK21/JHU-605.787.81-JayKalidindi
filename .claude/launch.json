@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "module6",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8606", "--directory", "module6"],
+      "port": 8606
+    },
+    {
+      "name": "module7",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8607", "--directory", "module7"],
+      "port": 8607
+    },
+    {
+      "name": "module8",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8608", "--directory", "module8"],
+      "port": 8608
+    }
+  ]
+}

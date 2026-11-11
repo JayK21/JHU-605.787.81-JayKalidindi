@@ -50,3 +50,15 @@ input[type="text"] {
     transform: rotate(360deg);
   }
 }
+.nothing-found {
+  clear: both;
+  padding-top: 10px;
+}
+found-items {
+  display: block;
+  clear: both;
+  padding-top: 10px;
+}
+found-items li {
+  margin-bottom: 8px;
+}
